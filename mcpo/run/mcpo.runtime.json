@@ -1,0 +1,37 @@
+{
+  "mcpServers": {
+    "websearch": {
+      "type": "stdio",
+      "command": "/Users/andrewezimmer/Downloads/portable_mcp_stack_v2/services/websearch/.venv/bin/python",
+      "args": [
+        "/Users/andrewezimmer/Downloads/portable_mcp_stack_v2/services/python/websearch.py"
+      ]
+    },
+    "webfetch": {
+      "type": "stdio",
+      "command": "/Users/andrewezimmer/Downloads/portable_mcp_stack_v2/services/webfetch/.venv/bin/python",
+      "args": [
+        "/Users/andrewezimmer/Downloads/portable_mcp_stack_v2/services/python/webfetch.py"
+      ]
+    },
+    "filesystem": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "/Users/andrewezimmer/tools/GenAI_Filesystem/ro",
+        "/Users/andrewezimmer/tools/GenAI_Filesystem/staging",
+        "/Users/andrewezimmer/tools/GenAI_Filesystem/dropbox"
+      ]
+    },
+    "memory": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-memory"
+      ]
+    }
+  }
+}

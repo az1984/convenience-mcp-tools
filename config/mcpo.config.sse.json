@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "websearch": {
+      "type": "sse",
+      "url": "http://127.0.0.1:7011/sse"
+    },
+    "webfetch": {
+      "type": "sse",
+      "url": "http://127.0.0.1:7012/sse"
+    },
+    "filesystem": {
+      "type": "sse",
+      "url": "http://127.0.0.1:7013/sse"
+    },
+    "memory": {
+      "type": "sse",
+      "url": "http://127.0.0.1:7014/sse"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "mcpServers": {
+    "websearch": {
+      "type": "stdio",
+      "command": "$ROOT/services/websearch/.venv/bin/python",
+      "args": [
+        "../../services/python/websearch.py"
+      ]
+    },
+    "webfetch": {
+      "type": "stdio",
+      "command": "$ROOT/services/webfetch/.venv/bin/python",
+      "args": [
+        "../../services/python/webfetch.py"
+      ]
+    },
+    "filesystem": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "$FS_BASE/ro",
+        "$FS_BASE/staging",
+        "$FS_BASE/dropbox"
+      ]
+    },
+    "memory": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-memory"
+      ]
+    }
+  }
+}
