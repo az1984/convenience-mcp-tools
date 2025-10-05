@@ -7,16 +7,16 @@
 ## One-time prep
 ```bash
 cd portable_mcp_stack_v2
-chmod +x prepare.sh stack.sh mcpo/mcpoctl.sh services/*/appctl.sh
+chmod +x prepare.sh control.sh mcpo/mcpoctl.sh services/*/appctl.sh
 # Adjust tool paths in toolchain.env if needed
 ./prepare.sh
 ```
 
 ## Run
 ```bash
-./stack.sh start
-./stack.sh status
-./stack.sh logs
+./control.sh start
+./control.sh status
+./control.sh logs
 open http://127.0.0.1:${PORT_MCPO:-8000}/docs
 ```
 
